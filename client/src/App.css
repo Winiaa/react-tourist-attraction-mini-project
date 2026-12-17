@@ -1,0 +1,160 @@
+/* Main website container */
+.App {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+/* Website heading */
+.App h1 {
+  text-align: center;
+  color: #2c9ab7;
+  font-size: 48px;
+  margin-bottom: 30px;
+}
+
+/* Search label */
+.App > label {
+  display: block;
+  width: 80%;
+  margin: 0 auto;
+  font-size: 16px;
+}
+
+/* Search input */
+.App > input {
+  display: block;
+  width: 80%;
+  margin: 0 auto 40px;
+  padding: 12px;
+  border: none;
+  border-bottom: 1px solid #aaa;
+  outline: none;
+  text-align: center;
+  font-size: 16px;
+}
+
+/* List of tourist attractions */
+.trip-list {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* Individual attraction card */
+.trip-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 25px;
+}
+
+/* Large photo */
+.main-photo {
+  width: 35%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 24px;
+}
+
+/* Right-side content */
+.trip-content {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Attraction title */
+.trip-content h2 {
+  font-size: 22px;
+  margin: 0 0 8px;
+}
+
+.trip-content h2 a {
+  text-decoration: none;
+  color: #333;
+}
+
+/* Description */
+.trip-content p {
+  color: #777;
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Read more link */
+.trip-content > a {
+  color: #2c9ab7;
+  font-size: 15px;
+}
+
+/* Categories */
+.trip-tags {
+  color: #777;
+  font-size: 14px;
+  margin: 8px 0 15px;
+}
+
+.trip-tags span {
+  text-decoration: underline;
+  margin-right: 8px;
+}
+
+/* Small photo container */
+.small-photos {
+  display: flex;
+  gap: 20px;
+}
+
+/* Individual small photo */
+.small-photos img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Mobile responsive layout */
+@media (max-width: 600px) {
+  .trip-card {
+    flex-direction: column;
+  }
+
+  .main-photo {
+    width: 100%;
+  }
+
+  .small-photos {
+    flex-wrap: wrap;
+  }
+
+  .small-photos img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .App h1 {
+    font-size: 36px;
+  }
+}
+
+.trip-tags span {
+  text-decoration: underline;
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+.copy-button {
+  background-color: #2c9ab7;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  cursor: pointer;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.copy-button:hover {
+  background-color: #217b94;
+}
